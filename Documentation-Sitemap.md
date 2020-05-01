@@ -1,0 +1,1 @@
+![HotelKroneHKB-Skizze](https://user-images.githubusercontent.com/438609/80795220-2cbd8b80-8b9c-11ea-982a-bdd95f3b4c46.jpeg)
